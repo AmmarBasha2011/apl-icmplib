@@ -1,20 +1,20 @@
 {
-  "name": "icmplib",
-  "package": "icmplib",
-  "version": "1.0.0",
-  "title": "مكتبة icmplib — مكتبة icmplib للغة APL للغة APL",
-  "description": "مكتبة icmplib للغة APL. كلمات عربية للغة APL تلف حزمة icmplib.",
-  "entry": "icmplib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "icmplib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "icmplib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-icmplib"
+ "name": "icmplib",
+ "package": "icmplib",
+ "version": "1.0.0",
+ "title": "مكتبة icmplib للغة APL",
+ "description": "مكتبة icmplib للغة APL. كلمات عربية للغة APL تلف حزمة icmplib.",
+ "entry": "icmplib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "icmplib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "icmplib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-icmplib"
 }
